@@ -33,14 +33,14 @@ jobs:
         run: gradle --no-daemon clean :pixel-transmitter:assembleDebug :fire-receiver:assembleDebug
 
       - name: Upload Pixel transmitter APK
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: pixel-gps-transmitter-debug
           path: pixel-transmitter/build/outputs/apk/debug/*.apk
           if-no-files-found: error
 
       - name: Upload Fire receiver APK
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: fire-tablet-gps-receiver-debug
           path: fire-receiver/build/outputs/apk/debug/*.apk
