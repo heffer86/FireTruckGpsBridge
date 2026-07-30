@@ -1,0 +1,1 @@
+This environment does not include the Android SDK or Gradle, so APK binaries were not compiled here. The complete Android Studio source project is included. Open it in Android Studio and build both debug APKs.

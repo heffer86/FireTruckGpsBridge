@@ -1,0 +1,5 @@
+<resources>
+<style name="Theme.GpsBridge" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+    <item name="android:fontFamily">sans</item><item name="colorPrimary">#b71c1c</item><item name="colorPrimaryVariant">#7f0000</item><item name="colorOnPrimary">#ffffff</item>
+</style>
+</resources>
